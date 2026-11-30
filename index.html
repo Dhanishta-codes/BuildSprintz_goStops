@@ -764,7 +764,7 @@ function drawCard(key, v){
 
   /* stats as stamps */
   const sy = py + 90;
-  ctx.font = '700 110px Caveat, cursive'; ctx.fillStyle = '#23201a';
+  ctx.font = '700 110px Caveat, cursive'; ctx.fillStyle = '#23201a;
   ctx.fillText(trips, W/2-230, sy);
   ctx.fillText(cities, W/2+230, sy);
   ctx.font = '700 30px "Space Grotesk",sans-serif'; ctx.fillStyle = '#7a7263';
@@ -783,11 +783,7 @@ function drawCard(key, v){
   ctx.font = '700 38px "Space Grotesk",sans-serif'; ctx.fillStyle = v.c;
   wrapText(ctx, 'tag the friend who is definitely the same type', W/2, yy+96, W-240, 50);
 
-  /* link back: the growth loop */
-  ctx.fillStyle = '#23201a';
-  ctx.fillRect(W/2-360, H-268, 720, 84);
-  ctx.font = '700 34px "Space Grotesk",sans-serif'; ctx.fillStyle = '#f6f1e7';
-  ctx.fillText('get yours: ' + CARD_URL, W/2, H-214, 680);
+
 
   /* attribution */
   if(CONFIG.showAttribution){
